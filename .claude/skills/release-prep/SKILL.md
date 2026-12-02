@@ -1,10 +1,10 @@
 ---
-name: "ship"
+name: "release-prep"
 description: "Cuts a release of the <app> Android app: runs the gate ladder, checks the release build configuration (R8, signing, baseline profile, 16 KB alignment), verifies the merged manifest and reports the artifacts."
 division: core
 ---
 
-# `<app>` ship skill
+# `<app>` release-prep skill
 
 > Reusable workflow for taking a change from "green on my machine" to "the
 > gates are green and the artifact is reproducible". An agent invokes this
