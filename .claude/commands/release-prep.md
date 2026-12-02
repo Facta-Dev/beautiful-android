@@ -1,14 +1,14 @@
 ---
-name: ship
-description: "Delegate to the ship skill — run the gate ladder and the release checks of the <app> Android app (R8, signing, baseline profile, 16 KB alignment, target SDK, merged manifest) and report the artifacts."
+name: release-prep
+description: "Delegate to the release-prep skill — run the gate ladder and the release checks of the <app> Android app (R8, signing, baseline profile, 16 KB alignment, target SDK, merged manifest) and report the artifacts."
 division: core
 ---
 
-# /ship
+# /release-prep
 
 ## Delegate
 
-Delegate to the **ship** skill. Activate when a change in `<app>` is ready to
+Delegate to the **release-prep** skill. Activate when a change in `<app>` is ready to
 be released or handed over.
 
 Steps:
