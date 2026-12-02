@@ -7,8 +7,8 @@
     "name": "Facta-Dev",
     "url": "https://github.com/Facta-Dev"
   },
-  "homepage": "https://github.com/Facta-Dev/beautifulandroid",
-  "repository": "https://github.com/Facta-Dev/beautifulandroid",
+  "homepage": "https://github.com/Facta-Dev/beautiful-android",
+  "repository": "https://github.com/Facta-Dev/beautiful-android",
   "license": "MIT",
   "keywords": [
     "android",
@@ -36,9 +36,9 @@
           "Review Android code with cited rules",
           "Port RN, web or Views screens to Compose"
         ],
-        "websiteURL": "https://github.com/Facta-Dev/beautifulandroid",
-        "supportURL": "https://github.com/Facta-Dev/beautifulandroid/issues",
-        "privacyPolicyURL": "https://github.com/Facta-Dev/beautifulandroid/blob/main/PRIVACY.md",
+        "websiteURL": "https://github.com/Facta-Dev/beautiful-android",
+        "supportURL": "https://github.com/Facta-Dev/beautiful-android/issues",
+        "privacyPolicyURL": "https://github.com/Facta-Dev/beautiful-android/blob/main/PRIVACY.md",
         "defaultPrompt": [
           "Review this Compose screen and list what to fix first",
           "Port this React Native screen to Kotlin + Compose",

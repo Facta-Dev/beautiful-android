@@ -2,7 +2,7 @@
   "schema_version": 1,
   "diagram_type": "sequence",
   "meta": {
-    "title": "beautifulandroid — Credential & Trust Sequence",
+    "title": "beautiful-android — Credential & Trust Sequence",
     "quality_profile": "showcase",
     "views": [
       {

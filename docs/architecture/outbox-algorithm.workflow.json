@@ -2,7 +2,7 @@
   "schema_version": 2,
   "diagram_type": "workflow",
   "meta": {
-    "title": "beautifulandroid \u2014 Offline Outbox Algorithm (Room + WorkManager)",
+    "title": "beautiful-android \u2014 Offline Outbox Algorithm (Room + WorkManager)",
     "quality_profile": "showcase",
     "output": "outbox-algorithm.workflow.html"
   },

@@ -2,7 +2,7 @@
   "schema_version": 3,
   "diagram_type": "lifecycle",
   "meta": {
-    "title": "beautifulandroid \u2014 Runtime Lifecycle",
+    "title": "beautiful-android \u2014 Runtime Lifecycle",
     "quality_profile": "showcase",
     "output": "runtime-lifecycle.lifecycle.html"
   },

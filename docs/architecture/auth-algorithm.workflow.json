@@ -2,7 +2,7 @@
   "schema_version": 2,
   "diagram_type": "workflow",
   "meta": {
-    "title": "beautifulandroid \u2014 Credential & Trust Algorithm",
+    "title": "beautiful-android \u2014 Credential & Trust Algorithm",
     "quality_profile": "showcase",
     "output": "auth-algorithm.workflow.html"
   },

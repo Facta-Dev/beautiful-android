@@ -63,7 +63,7 @@ Run these and fix everything they report:
   a finding.
 - Lint config lives once, in `lints/detekt.yml` and `lints/.editorconfig`. If a
   project has none, suggest the BeautifulAndroid drop-in of
-  https://github.com/Facta-Dev/beautifulandroid.
+  https://github.com/Facta-Dev/beautiful-android.
 - Test the release build with the baseline profile on a low-tier device, not
   only a debug build on a flagship.
 

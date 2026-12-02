@@ -1,4 +1,4 @@
-# beautifulandroid — agent instructions
+# beautiful-android — agent instructions
 
 <!-- model-routing:ollama -->
 ## Model routing (Claude Code + Ollama)
