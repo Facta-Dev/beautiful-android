@@ -183,21 +183,25 @@ The unbreakable rules:
 
 ## Architecture diagrams
 
+<p align="center">
+  <img src="docs/architecture/c4-containers.svg" alt="Beautiful Android container diagram: the device user, the Compose app, the Gradle module graph, the domain, data and platform modules, the Keystore credential plane, the WorkManager drain, the FCM channel and the Backend API" width="880">
+</p>
+
 Beautiful Android ships eight [Archify](https://github.com/tt-a1i/archify)
 diagrams under [`docs/architecture/`](docs/architecture/README.md). Each one
 is a standalone HTML page you can open in a browser, paired with the JSON it
-was rendered from.
+was rendered from and an SVG export.
 
-| Diagram | Type | What it shows |
-|---|---|---|
-| [c4-containers](docs/architecture/c4-containers.html) | architecture | The app, the Gradle modules under it, the device stores and the systems around them |
-| [services-slices](docs/architecture/services-slices.architecture.html) | architecture | The module topology and the dependency walls, each with the gate that enforces it |
-| [auth-algorithm](docs/architecture/auth-algorithm.workflow.html) | workflow | Credential Manager or AppAuth + PKCE, the Keystore seal, the server-side gate |
-| [outbox-algorithm](docs/architecture/outbox-algorithm.workflow.html) | workflow | The Room outbox row, the WorkManager drain, the server answer and the dead letter |
-| [auth-sequence](docs/architecture/auth-sequence.sequence.html) | sequence | The full sign-in chain, then the sign-out revoke and wipe |
-| [outbox-sequence](docs/architecture/outbox-sequence.sequence.html) | sequence | The write transaction, the drain, the settle and the state the user sees |
-| [database-dataflow](docs/architecture/database-dataflow.dataflow.html) | dataflow | Where state goes: Room, the outbox table, Keystore, WorkManager and the API |
-| [runtime-lifecycle](docs/architecture/runtime-lifecycle.lifecycle.html) | lifecycle | Boot, init, navigation, the ViewModel and steady state, with the gates and endings |
+| Diagram | Type | What it shows | SVG |
+|---|---|---|---|
+| [c4-containers](docs/architecture/c4-containers.html) | architecture | The app, the Gradle modules under it, the device stores and the systems around them | [svg](docs/architecture/c4-containers.svg) |
+| [services-slices](docs/architecture/services-slices.architecture.html) | architecture | The module topology and the dependency walls, each with the gate that enforces it | [svg](docs/architecture/services-slices.architecture.svg) |
+| [auth-algorithm](docs/architecture/auth-algorithm.workflow.html) | workflow | Credential Manager or AppAuth + PKCE, the Keystore seal, the server-side gate | [svg](docs/architecture/auth-algorithm.workflow.svg) |
+| [outbox-algorithm](docs/architecture/outbox-algorithm.workflow.html) | workflow | The Room outbox row, the WorkManager drain, the server answer and the dead letter | [svg](docs/architecture/outbox-algorithm.workflow.svg) |
+| [auth-sequence](docs/architecture/auth-sequence.sequence.html) | sequence | The full sign-in chain, then the sign-out revoke and wipe | [svg](docs/architecture/auth-sequence.sequence.svg) |
+| [outbox-sequence](docs/architecture/outbox-sequence.sequence.html) | sequence | The write transaction, the drain, the settle and the state the user sees | [svg](docs/architecture/outbox-sequence.sequence.svg) |
+| [database-dataflow](docs/architecture/database-dataflow.dataflow.html) | dataflow | Where state goes: Room, the outbox table, Keystore, WorkManager and the API | [svg](docs/architecture/database-dataflow.dataflow.svg) |
+| [runtime-lifecycle](docs/architecture/runtime-lifecycle.lifecycle.html) | lifecycle | Boot, init, navigation, the ViewModel and steady state, with the gates and endings | [svg](docs/architecture/runtime-lifecycle.lifecycle.svg) |
 
 ## The lints config
 
