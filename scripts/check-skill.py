@@ -244,8 +244,6 @@ class YamlParser:
                 chunks.append("")
                 self.i += 1
                 continue
-            if self._is_empty(line) and line.lstrip().startswith("#") and content_indent is None:
-                break
             ind = self._indent(line)
             if ind <= key_indent:
                 break
@@ -868,7 +866,7 @@ class Checker:
                 % (len(body_lines), MAX_BODY_LINES),
                 level="warning",
             )
-        mentioned_refs.extend(self._check_doc_links(skill_md, text, [skill_dir]))
+        mentioned_refs.extend(self._check_doc_links(skill_md, body, [skill_dir], body_start - 1))
         self._check_orphans(skill_dir, mentioned_refs)
         self._check_evals(skill_dir)
 
@@ -899,7 +897,7 @@ class Checker:
             resolved_refs.append(hit)
 
     def _check_doc_links(
-        self, path: Path, text: str, skill_dirs: Sequence[Path]
+        self, path: Path, text: str, skill_dirs: Sequence[Path], line_offset: int = 0
     ) -> List[Path]:
         resolved_refs: List[Path] = []
         for match in MD_LINK_RE.finditer(text):
@@ -909,7 +907,7 @@ class Checker:
             self._check_relative_url(
                 path,
                 url,
-                text[: match.start()].count("\n") + 1,
+                text[: match.start()].count("\n") + 1 + line_offset,
                 skill_dirs,
                 resolved_refs,
             )
@@ -920,7 +918,7 @@ class Checker:
             self._check_relative_url(
                 path,
                 url,
-                text[: match.start()].count("\n") + 1,
+                text[: match.start()].count("\n") + 1 + line_offset,
                 skill_dirs,
                 resolved_refs,
             )
@@ -931,13 +929,13 @@ class Checker:
             self._check_relative_url(
                 path,
                 url,
-                text[: match.start()].count("\n") + 1,
+                text[: match.start()].count("\n") + 1 + line_offset,
                 skill_dirs,
                 resolved_refs,
             )
         for match in REF_MENTION_RE.finditer(text):
             mention = "references/" + match.group(1)
-            line = text[: match.start()].count("\n") + 1
+            line = text[: match.start()].count("\n") + 1 + line_offset
             found = None
             candidates = [path.parent / mention]
             candidates.extend(sd / mention for sd in skill_dirs)
@@ -1022,7 +1020,9 @@ class Checker:
             self._check_graders(graders_dir)
         script_name = scaffold if isinstance(scaffold, str) else None
         script_path = case_dir / script_name if script_name else case_dir / "place-files.sh"
-        if script_name and not script_path.is_file():
+        if not script_path.resolve().is_relative_to(case_dir.resolve()):
+            self.add(case_dir / script_name, 1, "scaffold_script must stay inside the case directory")
+        elif script_name and not script_path.is_file():
             self.add(case_dir / script_name, 1, "missing file")
         elif script_path.is_file():
             self._check_place_files(script_path, case_dir / "files")

@@ -46,7 +46,8 @@ def cpp_blocks(text: str):
         if fence is None:
             if stripped.startswith("```"):
                 fence = "```"
-                lang = stripped[3:].strip().split(",")[0].lower()
+                info = stripped[3:].strip().split()
+                lang = info[0].split(",")[0].lstrip("{.").rstrip("}").lower() if info else ""
                 start = number + 1
                 body = []
             continue
@@ -91,6 +92,13 @@ def check_balance(code: str):
                 return line, "unterminated block comment"
             line += code[i:end].count("\n")
             i = end + 2
+            continue
+        if ch == '"' and code[i : i + 3] == '"""':
+            end = code.find('"""', i + 3)
+            if end == -1:
+                return line, "unterminated raw string"
+            line += code[i:end].count("\n")
+            i = end + 3
             continue
         if ch in "\"'":
             quote = ch

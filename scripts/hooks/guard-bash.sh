@@ -54,7 +54,7 @@ if has "${RM_RF}${Q}"'(/(etc|usr|var|bin|lib|opt|boot|dev|home|root|Users)(/[^[:
 fi
 
 # git push --force / -f to main or master (--force-with-lease is only a warn).
-if has 'git[[:space:]]+push[[:space:]]' && has "(main|master)${T}" \
+if has 'git[[:space:]]+push[[:space:]]' && has '(^|[^A-Za-z0-9_/-])(main|master)${T}' \
    && has "(\\-\\-force${T}|[[:space:]]-f${T})" \
    && ! has '\-\-force-with-lease'; then
   echo "guard-bash: BLOCKED — force-push to main/master violates the append-only history rule." >&2
