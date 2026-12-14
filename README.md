@@ -54,7 +54,8 @@ newest first (see CLAUDE.md for the convention). Latest, in one line: the
 2026-12-14 sibling-registry sweep — the playbook registry and README now
 count twenty-one implementations of the 1:n series, with the
 beautiful-devops-cli/-mobile/-extension companions added to the Siblings
-links.
+links — and the reviewer kit gained `client/design-critique-reviewer`, a
+Facta-Dev customization of the ei2 specialist-design methodology (MIT).
 
 ## Why
 
@@ -78,6 +79,11 @@ This repo carries the `mobile-android` kit plane from
 [`ai-coding-playbook`](https://github.com/Facta-Dev/ai-coding-playbook):
 `.claude/agents`, `.claude/skills`, `.claude/commands`, and the
 `model-routing:ollama` block in `CLAUDE.md`.
+
+Some agents in this pack are Facta-Dev customizations of ei2 methodology
+agents ([https://facta.dev/products/ei2](https://facta.dev/products/ei2)),
+used under their MIT license; provenance is recorded beside the agents in
+`.claude/agents/client/CREDITS.md`.
 
 Verify or repair the wiring from the playbook checkout:
 
