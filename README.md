@@ -46,6 +46,15 @@ repository, and implementation gaps are reported upstream. The rule is in
 
 Before this repository's build, review or port skills run, a system or change is designed under [`PLAYBOOK_BLUEPRINT.md`](https://github.com/Facta-Dev/ai-coding-playbook/blob/main/PLAYBOOK_BLUEPRINT.md): the user-scope `blueprint` skill interviews, locks the stack, and hands off a self-contained bundle naming this repository as the implementation.
 
+### Changelog
+
+Every change to this repository is recorded in
+[CHANGELOG.md](CHANGELOG.md) — Keep a Changelog format, dated entries,
+newest first (see CLAUDE.md for the convention). Latest, in one line: the
+2026-12-14 sibling-registry sweep — the playbook registry and README now
+count twenty-one implementations of the 1:n series, with the
+beautiful-devops-cli/-mobile/-extension companions added to the Siblings
+links.
 
 ## Why
 

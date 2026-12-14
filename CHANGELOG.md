@@ -4,6 +4,22 @@ All notable changes to this project are listed here. Versions follow
 [Semantic Versioning](https://semver.org/), and the version lives in
 `.claude-plugin/plugin.json`.
 
+## 2026-12-14
+
+### Changed
+
+- The cross-repo playbook registry (`.claude/rules/playbooks.md`) and the
+  README now read **twenty-one implementations** of the 1:n series
+  ([`ai-coding-playbook`](https://github.com/Facta-Dev/ai-coding-playbook) as
+  the 1): [`beautiful-devops-cli`](https://github.com/Facta-Dev/beautiful-devops-cli),
+  [`beautiful-devops-mobile`](https://github.com/Facta-Dev/beautiful-devops-mobile)
+  and [`beautiful-devops-extension`](https://github.com/Facta-Dev/beautiful-devops-extension)
+  joined as companions, and the Siblings section links the full twenty-one.
+  This is the 2026-12-14 sibling-registry sweep across the series.
+- Established the changelog convention: every change to this repository ships
+  a dated entry here in the same change; `README.md` carries the synthesis and
+  link.
+
 ## [Unreleased]
 
 - Added an Open Code Review (`ocr`) pre-pass to the `review` skill: `ocr delegate preview|rule` selects the reviewable files and seeds the rule set, and a native `ocr review --model <tier>` pass can fold its line-level findings into the verdict.
