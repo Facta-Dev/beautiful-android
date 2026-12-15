@@ -9,7 +9,8 @@
     {
       "name": "beautiful-android",
       "source": "./",
-      "description": "Skills that teach Claude to write, review, and port idiomatic Kotlin + Jetpack Compose apps, with the Gradle-module and main-thread contract and a proven detekt config."
+      "description": "Skills that teach Claude to write, review, and port idiomatic Kotlin + Jetpack Compose apps, with the Gradle-module and main-thread contract and a proven detekt config.",
+      "version": "0.1.2"
     }
   ]
 }
